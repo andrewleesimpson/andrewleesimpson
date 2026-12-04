@@ -1,20 +1,24 @@
 # Hey, I'm Andrew 👋
 
-I'm a Clinical Scientist working in Medical Physics & Clinical Engineering. I lead the Clinical Scientific Computing & Informatics section within Radiotherapy Physics at Hull University Teaching Hospitals NHS Trust.
+I'm an HCPC-registered Clinical Scientist in Medical Physics & Clinical Engineering, leading the Clinical Scientific Computing & Informatics (CSCI) section within Radiotherapy Physics at Hull University Teaching Hospitals NHS Trust.
 
-My background spans computer science, software engineering, clinical measurement, medical physics and clinical engineering. I'm interested in bringing these disciplines together to solve problems, develop better clinical systems and explore new ways of applying technology in healthcare.
+My background spans clinical physiological measurement, medical physics, clinical engineering, computer science and software engineering. I am interested in bringing these disciplines together to address clinical challenges, develop scientific and computational solutions, and advance the application of technology in healthcare.
 
-### 🔬 Interests
+### 🔬 Areas of Interest
 
-- 🧬 Computational medicine and medical physics
-- 💻 Software engineering, clinical systems and informatics
-- 🏥 Healthcare technology, clinical safety and digital innovation
-- 🤖 Artificial intelligence and its applications in healthcare
+- 🏥 **Medical Physics & Clinical Science** – Applied physics, clinical measurement and computational approaches to healthcare.
+- 🧬 **Computational Medicine & Clinical Bioinformatics** – Applying computational methods and data science to clinical and scientific problems.
+- 💻 **Clinical Scientific Computing** – Clinical software development, systems integration, automation and informatics.
+- ⚙️ **Clinical Engineering** – Medical device development, software, safety and technology innovation.
+- 🤖 **Artificial Intelligence** – Exploring applications of AI, machine learning and advanced computational methods in healthcare.
 
-I'm currently undertaking the NHS Higher Specialist Scientist Training programme and a Doctor of Clinical Science (DClinSci) at the University of Manchester.
+### 🎓 Academic & Professional Development
 
-### 🌐 Find me elsewhere
+Currently undertaking the NHS Higher Specialist Scientist Training (HSST) programme in Clinical Bioinformatics (Physical Sciences), alongside a Doctor of Clinical Science (DClinSci) at the University of Manchester.
 
-- [Personal website](https://andrewleesimpson.com)
-- [University of Manchester](https://research.manchester.ac.uk/en/persons/andrew-simpson)
+### 🌐 Find Me Elsewhere
+
+- [Personal Website](https://www.andrewleesimpson.com)
+- [University of Manchester – Research Profile](https://research.manchester.ac.uk/en/persons/andrew-simpson/)
+- [LinkedIn](https://www.linkedin.com/in/andrewleesimpson/)
 - [ORCID](https://orcid.org/0000-0003-2296-6626)
